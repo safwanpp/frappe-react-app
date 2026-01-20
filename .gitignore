@@ -53,3 +53,7 @@ jspm_packages/
 
 # Aider AI Chat
 .aider*
+
+react_app/public/dashboard
+react_app/public/node_modules
+react_app/www/dashboard.html
